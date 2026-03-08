@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>YOUR LUCK</title>  
+<style>
+button{
+    background-color: rgb(68, 219, 4);
+    color: white;
+    padding: 17px 27px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 23px;
+    position: static;
+    margin-bottom: 80px;
+    margin-top: auto;
+    left: 45%;
+    align-self: center;
+    transition: translateX(-50%);
+}
+.ch-yt001 { 
+    height: 300px;
+    background:fixed;
+    padding: 20px;
+    color: white;
+}
+body {
+    text-align: left;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    flex-direction: column;
+    display: flex;
+    padding-top: 215px;
+}
+html {
+    background-color: rgb(28, 27, 27);
+}
+#secret-picture {
+    display: none;
+    margin: 20px auto;
+    max-width: 300px;
+    border-radius: 15px;
+    box-shadow: o 10px 20px rgba(0,0,0,0,.2);
+}
+</style>
+</head>
+<body> 
+<div id="picture-container">
+<img id="secret-picture" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3AOl9AJBCrdVkmBB3idh2T75S19_1xLqf0Q&s" alt="surprise pic">
+</div>
+<div class="ch-yt001">
+<h1> scrol down to see your LUCK</h1>
+<p style="font-size: 23px;">in this web specially made by NahuMkifle you will discover you luck of the day to do that you just need
+ to hit the button down that you'll find by scrolling down.
+</p>
+<p style="font-size: 30px; font-weight: 1000;">and also if you want to find me just just follow me on my social media acounts.
+</p>
+<ul>
+   <li> Instagram: @great_nahu.mk</li> 
+   <li> Treads: NahuMkifle</li>
+   <li> TikTok: nm_deku</li>
+</ul>
+</div>
+<button id="show-bnt" onclick="showPicture()" ><strong>SEE YOUR LUCK</strong></button>
+<script>
+   function showPicture() {
+            // 1. Find the picture and the button
+            var pic = document.getElementById("secret-picture");
+            var btn = document.getElementById("show-btn");
+
+            // 2. Make the picture visible
+            pic.style.display = "block";
+
+            // 3. Hide the button 
+            btn.style.display = "none";
+        }
+</script>
+</body>
+</html>
